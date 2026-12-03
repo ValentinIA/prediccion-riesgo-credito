@@ -1,0 +1,138 @@
+{
+  "generado": "2026-12-02T14:39:37+00:00",
+  "versiones": {
+    "scikit-learn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "n_train": 22796,
+  "n_test": 5699,
+  "umbral": 0.5,
+  "modelos": {
+    "regresion_logistica": {
+      "nombre": "Regresión logística",
+      "fichero": "Regresion_Logistica.joblib",
+      "auc_cv": 0.8592,
+      "auc_cv_std": 0.0058,
+      "auc_test": 0.8629,
+      "accuracy": 0.8507,
+      "precision": 0.7354,
+      "recall": 0.4875,
+      "f1": 0.5863,
+      "matriz_confusion": [
+        [
+          4245,
+          217
+        ],
+        [
+          634,
+          603
+        ]
+      ]
+    },
+    "knn": {
+      "nombre": "KNN (k=5)",
+      "fichero": "KNN.joblib",
+      "auc_cv": 0.8611,
+      "auc_cv_std": 0.0064,
+      "auc_test": 0.8687,
+      "accuracy": 0.8923,
+      "precision": 0.8368,
+      "recall": 0.6257,
+      "f1": 0.716,
+      "matriz_confusion": [
+        [
+          4311,
+          151
+        ],
+        [
+          463,
+          774
+        ]
+      ]
+    },
+    "arbol_decision": {
+      "nombre": "Árbol de decisión",
+      "fichero": "Arbol_Decision.joblib",
+      "auc_cv": 0.866,
+      "auc_cv_std": 0.0094,
+      "auc_test": 0.8725,
+      "accuracy": 0.9145,
+      "precision": 0.8989,
+      "recall": 0.6831,
+      "f1": 0.7763,
+      "matriz_confusion": [
+        [
+          4367,
+          95
+        ],
+        [
+          392,
+          845
+        ]
+      ]
+    },
+    "random_forest": {
+      "nombre": "Random Forest",
+      "fichero": "Random_Forest.joblib",
+      "auc_cv": 0.9248,
+      "auc_cv_std": 0.0062,
+      "auc_test": 0.9328,
+      "accuracy": 0.9274,
+      "precision": 0.9392,
+      "recall": 0.7114,
+      "f1": 0.8096,
+      "matriz_confusion": [
+        [
+          4405,
+          57
+        ],
+        [
+          357,
+          880
+        ]
+      ]
+    },
+    "xgboost": {
+      "nombre": "XGBoost",
+      "fichero": "XGBoost.joblib",
+      "auc_cv": 0.9392,
+      "auc_cv_std": 0.0041,
+      "auc_test": 0.9463,
+      "accuracy": 0.9317,
+      "precision": 0.9444,
+      "recall": 0.7284,
+      "f1": 0.8225,
+      "matriz_confusion": [
+        [
+          4409,
+          53
+        ],
+        [
+          336,
+          901
+        ]
+      ]
+    },
+    "hist_gradient_boosting": {
+      "nombre": "Gradient boosting por histogramas",
+      "fichero": "HistGradientBoosting.joblib",
+      "auc_cv": 0.9363,
+      "auc_cv_std": 0.0057,
+      "auc_test": 0.943,
+      "accuracy": 0.9274,
+      "precision": 0.9364,
+      "recall": 0.7138,
+      "f1": 0.8101,
+      "matriz_confusion": [
+        [
+          4402,
+          60
+        ],
+        [
+          354,
+          883
+        ]
+      ]
+    }
+  }
+}

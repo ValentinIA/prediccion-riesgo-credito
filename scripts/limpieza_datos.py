@@ -35,7 +35,8 @@ def limpieza_datos(df):
         'calificacion_prestamo',
         'incumplimiento_historial',
         'edad',
-        'monto_prestamo'
+        'monto_prestamo',
+        'duracion_credito'
     ]
     
     df_clean = df_clean.drop(columns=cols_a_eliminar, errors='ignore')

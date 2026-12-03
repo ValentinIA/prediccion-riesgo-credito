@@ -1,0 +1,8 @@
+# Versiones fijadas: los .joblib deben cargarse con las mismas versiones con las que se entrenaron
+scikit-learn==1.7.2
+xgboost==3.2.0
+pandas==2.3.3
+numpy==2.2.6
+joblib==1.5.3
+fastapi==0.162.5
+uvicorn[standard]==0.54.0

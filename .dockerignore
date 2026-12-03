@@ -1,0 +1,4 @@
+*
+!api/
+!modelos/
+api/__pycache__/
